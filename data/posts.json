@@ -381,7 +381,7 @@
     "date": "2026-10-22",
     "url": "https://x.ai/news/partnernetworkannouncement",
     "source": "xai",
-    "description": ""
+    "description": "CompanyOct 22, 2026"
   },
   {
     "id": "claude:product",
@@ -981,7 +981,7 @@
     "date": "2026-09-21",
     "url": "https://x.ai/news/grok-4-7",
     "source": "xai",
-    "description": "SpaceXSI's most powerful model for coding and knowledge work. Twice as fast, at half the price of comparable models."
+    "description": "ProductSep 21, 2026"
   },
   {
     "id": "claude:features",
@@ -1301,7 +1301,7 @@
     "date": "2026-09-01",
     "url": "https://x.ai/news/biosafety-at-the-frontier",
     "source": "xai",
-    "description": "LatchBio evaluated Grok's performance on biosecurity monitoring and adversarial biological tasks. They found that Grok 4.6 detects and refuses dangerous queries more reliably than any other frontier system."
+    "description": "CompanySep 1, 2026"
   },
   {
     "id": "claude:improving-alignment-security-efforts",
@@ -1425,7 +1425,7 @@
   },
   {
     "id": "xai:grok-4-6-microsoft-foundry",
-    "title": "Grok 4.6 on Microsoft Foundry",
+    "title": "ProductAug 26, 2026Grok 4.6 on Microsoft Foundry",
     "date": "2026-08-26",
     "url": "https://x.ai/news/grok-4-6-microsoft-foundry",
     "source": "xai",
@@ -1505,7 +1505,7 @@
   },
   {
     "id": "xai:grok-4-6-vertex-ai",
-    "title": "Grok 4.6 on Gemini Enterprise Agent Platform",
+    "title": "ProductAug 21, 2026Grok 4.6 on Gemini Enterprise Agent Platform",
     "date": "2026-08-21",
     "url": "https://x.ai/news/grok-4-6-vertex-ai",
     "source": "xai",
@@ -1545,7 +1545,7 @@
   },
   {
     "id": "xai:grok-4-6-amazon-bedrock",
-    "title": "Grok 4.6 on Amazon Bedrock",
+    "title": "ProductAug 19, 2026Grok 4.6 on Amazon Bedrock",
     "date": "2026-08-19",
     "url": "https://x.ai/news/grok-4-6-amazon-bedrock",
     "source": "xai",
@@ -1625,7 +1625,7 @@
   },
   {
     "id": "xai:grok-4-6-github-copilot",
-    "title": "Grok 4.6 in GitHub Copilot",
+    "title": "ProductAug 14, 2026Grok 4.6 in GitHub Copilot",
     "date": "2026-08-14",
     "url": "https://x.ai/news/grok-4-6-github-copilot",
     "source": "xai",
@@ -1729,7 +1729,7 @@
   },
   {
     "id": "xai:grok-4-6",
-    "title": "Introducing Grok 4.6",
+    "title": "Grok 4.6Aug 2026",
     "date": "2026-08-12",
     "url": "https://x.ai/news/grok-4-6",
     "source": "xai",
@@ -1929,7 +1929,7 @@
   },
   {
     "id": "xai:grok-voice-think-fast-2",
-    "title": "Introducing Grok Voice 2.0",
+    "title": "ProductJul 29, 2026Introducing Grok Voice 2.0",
     "date": "2026-07-29",
     "url": "https://x.ai/news/grok-voice-think-fast-2",
     "source": "xai",
@@ -1969,7 +1969,7 @@
   },
   {
     "id": "xai:grok-github-copilot",
-    "title": "Grok 4.5 in GitHub Copilot",
+    "title": "ProductJul 28, 2026Grok 4.5 in GitHub Copilot",
     "date": "2026-07-28",
     "url": "https://x.ai/news/grok-github-copilot",
     "source": "xai",
@@ -2249,7 +2249,7 @@
   },
   {
     "id": "xai:grok-4-5",
-    "title": "Introducing Grok 4.5",
+    "title": "Grok 4.5Jul 2026",
     "date": "2026-07-16",
     "url": "https://x.ai/news/grok-4-5",
     "source": "xai",
@@ -2761,7 +2761,7 @@
   },
   {
     "id": "xai:grok-databricks",
-    "title": "Grok on Databricks",
+    "title": "ProductJun 18, 2026Grok on Databricks",
     "date": "2026-06-18",
     "url": "https://x.ai/news/grok-databricks",
     "source": "xai",
@@ -2785,7 +2785,7 @@
   },
   {
     "id": "xai:grok-amazon-bedrock",
-    "title": "Grok on Amazon Bedrock",
+    "title": "ProductJun 17, 2026Grok on Amazon Bedrock",
     "date": "2026-06-17",
     "url": "https://x.ai/news/grok-amazon-bedrock",
     "source": "xai",
@@ -3897,7 +3897,7 @@
   },
   {
     "id": "xai:anthropic-compute-partnership",
-    "title": "New Compute Partnership with Anthropic",
+    "title": "CompanyMay 6, 2026New Compute Partnership with Anthropic",
     "date": "2026-05-06",
     "url": "https://x.ai/news/anthropic-compute-partnership",
     "source": "xai",
@@ -4137,7 +4137,7 @@
   },
   {
     "id": "xai:grok-voice-think-fast-1",
-    "title": "Grok Voice 1.0",
+    "title": "ProductApr 23, 2026Grok Voice 1.0",
     "date": "2026-04-23",
     "url": "https://x.ai/news/grok-voice-think-fast-1",
     "source": "xai",
@@ -5185,7 +5185,7 @@
   },
   {
     "id": "xai:xai-joins-spacex",
-    "title": "xAI joins SpaceX",
+    "title": "CompanyFeb 2, 2026xAI joins SpaceX",
     "date": "2026-02-02",
     "url": "https://x.ai/news/xai-joins-spacex",
     "source": "xai",
@@ -5369,7 +5369,7 @@
   },
   {
     "id": "xai:series-e",
-    "title": "xAI Raises $20B Series E",
+    "title": "CompanyJan 6, 2026xAI Raises $20B Series E",
     "date": "2026-01-06",
     "url": "https://x.ai/news/series-e",
     "source": "xai",
@@ -5417,7 +5417,7 @@
   },
   {
     "id": "xai:us-gov-dept-of-war",
-    "title": "Supporting the DOW's mission with AI",
+    "title": "CompanyDec 22, 2025Supporting the DOW's mission with AI",
     "date": "2025-12-22",
     "url": "https://x.ai/news/us-gov-dept-of-war",
     "source": "xai",
@@ -5505,7 +5505,7 @@
   },
   {
     "id": "xai:el-salvador-partnership",
-    "title": "xAI and El Salvador Pioneer the World's First Nationwide AI Education Program",
+    "title": "CompanyDec 11, 2025xAI and El Salvador Pioneer the World's First Nationwide AI Education Program",
     "date": "2025-12-11",
     "url": "https://x.ai/news/el-salvador-partnership",
     "source": "xai",
@@ -5697,7 +5697,7 @@
   },
   {
     "id": "xai:grok-4-1-fast",
-    "title": "Grok 4.1 Fast and Agent Tools API",
+    "title": "APINov 19, 2025Grok 4.1 Fast and Agent Tools API",
     "date": "2025-11-19",
     "url": "https://x.ai/news/grok-4-1-fast",
     "source": "xai",
@@ -5705,7 +5705,7 @@
   },
   {
     "id": "xai:grok-goes-global",
-    "title": "Grok goes Global with KSA",
+    "title": "CompanyNov 19, 2025Grok goes Global with KSA",
     "date": "2025-11-19",
     "url": "https://x.ai/news/grok-goes-global",
     "source": "xai",
@@ -5753,7 +5753,7 @@
   },
   {
     "id": "xai:grok-4-1",
-    "title": "Grok 4.1",
+    "title": "Grok 4.1Nov 2025",
     "date": "2025-11-17",
     "url": "https://x.ai/news/grok-4-1",
     "source": "xai",
@@ -6201,7 +6201,7 @@
   },
   {
     "id": "xai:onegov",
-    "title": "Expanding xAI for Government with GSA OneGov",
+    "title": "CompanySep 25, 2025Expanding xAI for Government with GSA OneGov",
     "date": "2025-09-25",
     "url": "https://x.ai/news/onegov",
     "source": "xai",
@@ -6249,7 +6249,7 @@
   },
   {
     "id": "xai:grok-4-fast",
-    "title": "Grok 4 Fast",
+    "title": "ProductSep 19, 2025Grok 4 Fast",
     "date": "2025-09-19",
     "url": "https://x.ai/news/grok-4-fast",
     "source": "xai",
@@ -6297,7 +6297,7 @@
   },
   {
     "id": "xai:grok-code-fast-1",
-    "title": "Grok Code Fast 1",
+    "title": "ProductAug 28, 2025Grok Code Fast 1",
     "date": "2025-08-28",
     "url": "https://x.ai/news/grok-code-fast-1",
     "source": "xai",
@@ -6385,7 +6385,7 @@
   },
   {
     "id": "xai:government",
-    "title": "Announcing xAI for Government",
+    "title": "CompanyJul 14, 2025Announcing xAI for Government",
     "date": "2025-07-14",
     "url": "https://x.ai/news/government",
     "source": "xai",
@@ -6409,7 +6409,7 @@
   },
   {
     "id": "xai:grok-4",
-    "title": "Grok 4",
+    "title": "Grok 4Jul 2025",
     "date": "2025-07-09",
     "url": "https://x.ai/news/grok-4",
     "source": "xai",
@@ -7113,7 +7113,7 @@
   },
   {
     "id": "xai:grok-3",
-    "title": "Grok 3 Beta — The Age of Reasoning Agents",
+    "title": "Grok 3Feb 2025",
     "date": "2025-02-19",
     "url": "https://x.ai/news/grok-3",
     "source": "xai",
