@@ -8,6 +8,30 @@
     "description": ""
   },
   {
+    "id": "claude:security",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "date": "2026-12-02",
+    "url": "https://www.anthropic.com/news/security",
+    "source": "claude",
+    "description": "We’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on."
+  },
+  {
+    "id": "claude:joint-statement-post-quantum-cryptography",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "date": "2026-12-02",
+    "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+    "source": "claude",
+    "description": ""
+  },
+  {
+    "id": "claude:wellbeing-ai-use",
+    "title": "Wellbeing and AI use: A study of 2,000 Claude users",
+    "date": "2026-12-02",
+    "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+    "source": "claude",
+    "description": "We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude."
+  },
+  {
     "id": "gemma:cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
     "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
     "date": "2026-12-01",
@@ -84,6 +108,14 @@
     "title": "Genie 4 is now available",
     "date": "2026-11-18",
     "url": "https://deepmind.google/blog/genie-4-is-now-available",
+    "source": "gemma",
+    "description": ""
+  },
+  {
+    "id": "gemma:introducing-gemini-4-live-and-gemini-4-live-translate",
+    "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+    "date": "2026-11-18",
+    "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate",
     "source": "gemma",
     "description": ""
   },
@@ -710,14 +742,6 @@
     "url": "https://www.anthropic.com/research/launching-opt-in-vuln-finding-service-for-open-source",
     "source": "claude",
     "description": "We’re making available OSS Scanner, an opt-in vulnerability scanner for the open-source ecosystem that’s informed by our experience using Claude to find vulnerabilities during Project Glasswing."
-  },
-  {
-    "id": "claude:security",
-    "title": "Introducing the Anthropic Cyber Mission",
-    "date": "2026-10-08",
-    "url": "https://www.anthropic.com/news/security",
-    "source": "claude",
-    "description": "We’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on."
   },
   {
     "id": "claude:cyber-verification-program",
