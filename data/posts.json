@@ -8,6 +8,14 @@
     "description": ""
   },
   {
+    "id": "claude:2026-midterms",
+    "title": "Looking back on the 2026 midterms",
+    "date": "2026-12-03",
+    "url": "https://www.anthropic.com/research/2026-midterms",
+    "source": "claude",
+    "description": "We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information."
+  },
+  {
     "id": "claude:security",
     "title": "Joint statement on transition to post-quantum cryptography",
     "date": "2026-12-02",
