@@ -8,6 +8,14 @@
     "description": ""
   },
   {
+    "id": "claude:joint-statement-cryptography",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "date": "2026-12-05",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "source": "claude",
+    "description": ""
+  },
+  {
     "id": "claude:measuring-capabilities-pacing-frontier",
     "title": "Measuring model capabilities for pacing the frontier",
     "date": "2026-12-04",
