@@ -13,7 +13,7 @@
     "date": "2026-12-05",
     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
     "source": "claude",
-    "description": ""
+    "description": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards."
   },
   {
     "id": "claude:measuring-capabilities-pacing-frontier",
