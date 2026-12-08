@@ -8,6 +8,22 @@
     "description": ""
   },
   {
+    "id": "claude:new-dwarf-planet-hidden-in-public-data",
+    "title": "A new dwarf planet, hidden in public data",
+    "date": "2026-12-08",
+    "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+    "source": "claude",
+    "description": "Nolan Koblischke, a PhD student in astrophysics at the University of Toronto, explains how he used Claude to find a bright new dwarf planet candidate in public telescope archives, in parallel with a team at MIT."
+  },
+  {
+    "id": "gemma:nano-banana-3-brings-precise-creative-control-to-your-images",
+    "title": "Nano Banana 3 brings precise creative control to your images",
+    "date": "2026-12-08",
+    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+    "source": "gemma",
+    "description": ""
+  },
+  {
     "id": "claude:social-science-rct",
     "title": "Can coding agents accelerate social science?",
     "date": "2026-12-07",
