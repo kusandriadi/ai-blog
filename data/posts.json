@@ -8,6 +8,14 @@
     "description": ""
   },
   {
+    "id": "claude:social-science-rct",
+    "title": "Can coding agents accelerate social science?",
+    "date": "2026-12-07",
+    "url": "https://www.anthropic.com/research/social-science-rct",
+    "source": "claude",
+    "description": "We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers."
+  },
+  {
     "id": "claude:joint-statement-cryptography",
     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
     "date": "2026-12-05",
