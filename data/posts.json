@@ -8,6 +8,14 @@
     "description": ""
   },
   {
+    "id": "claude:multi-agent-governance",
+    "title": "The political economy of multi-agent governance",
+    "date": "2026-12-09",
+    "url": "https://www.anthropic.com/research/multi-agent-governance",
+    "source": "claude",
+    "description": "How well-known problems in political economy map to the problems that arise when large groups of AI agents work together."
+  },
+  {
     "id": "claude:new-dwarf-planet-hidden-in-public-data",
     "title": "A new dwarf planet, hidden in public data",
     "date": "2026-12-08",
