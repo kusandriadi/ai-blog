@@ -8,6 +8,38 @@
     "description": ""
   },
   {
+    "id": "claude:risk-report-updates",
+    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+    "date": "2026-12-10",
+    "url": "https://www.anthropic.com/news/risk-report-updates",
+    "source": "claude",
+    "description": ""
+  },
+  {
+    "id": "claude:acceleration-in-ai-capabilities",
+    "title": "Understanding the acceleration in AI capabilities",
+    "date": "2026-12-10",
+    "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+    "source": "claude",
+    "description": "Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?"
+  },
+  {
+    "id": "gemma:accurate-robust-transcription-for-real-world-audio",
+    "title": "Accurate, robust transcription for real-world audio",
+    "date": "2026-12-10",
+    "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+    "source": "gemma",
+    "description": ""
+  },
+  {
+    "id": "gemma:alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "date": "2026-12-10",
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+    "source": "gemma",
+    "description": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species."
+  },
+  {
     "id": "claude:multi-agent-governance",
     "title": "The political economy of multi-agent governance",
     "date": "2026-12-09",
