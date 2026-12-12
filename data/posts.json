@@ -8,6 +8,14 @@
     "description": ""
   },
   {
+    "id": "gemma:canos-pst-and-canos-switch-easing-power-grid-congestion",
+    "title": "Easing power grid congestion",
+    "date": "2026-12-11",
+    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+    "source": "gemma",
+    "description": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
+  },
+  {
     "id": "claude:risk-report-updates",
     "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
     "date": "2026-12-10",
