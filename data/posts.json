@@ -8,6 +8,22 @@
     "description": ""
   },
   {
+    "id": "claude:model-hardware-standard-arm",
+    "title": "Advancing the Model Hardware Standard with Arm",
+    "date": "2026-12-16",
+    "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+    "source": "claude",
+    "description": ""
+  },
+  {
+    "id": "gemma:advancing-frontier-cyber-defense-with-gemini-titanium",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "date": "2026-12-16",
+    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+    "source": "gemma",
+    "description": ""
+  },
+  {
     "id": "claude:security",
     "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
     "date": "2026-12-15",
@@ -93,7 +109,7 @@
     "date": "2026-12-10",
     "url": "https://www.anthropic.com/news/risk-report-updates",
     "source": "claude",
-    "description": ""
+    "description": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development."
   },
   {
     "id": "claude:acceleration-in-ai-capabilities",
@@ -438,6 +454,14 @@
     "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips",
     "source": "gemma",
     "description": ""
+  },
+  {
+    "id": "claude:how-researchers-use-claude",
+    "title": "AI for scientific discovery: How researchers use Claude",
+    "date": "2026-11-05",
+    "url": "https://www.anthropic.com/research/how-researchers-use-claude",
+    "source": "claude",
+    "description": "We analyzed 207,000 research sessions to learn how Claude is used in science, why some tasks get more use than others, and how AI could speed up discovery."
   },
   {
     "id": "claude:investigating-vault-particles-with-claude",
