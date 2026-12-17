@@ -117,7 +117,7 @@
     "date": "2026-12-10",
     "url": "https://www.anthropic.com/news/risk-report-updates",
     "source": "claude",
-    "description": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development."
+    "description": "Announcements"
   },
   {
     "id": "claude:acceleration-in-ai-capabilities",
@@ -142,6 +142,14 @@
     "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
     "source": "gemma",
     "description": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species."
+  },
+  {
+    "id": "claude:announcements",
+    "title": "Announcements",
+    "date": "2026-12-10",
+    "url": "https://www.anthropic.com/news/announcements",
+    "source": "claude",
+    "description": "Announcements"
   },
   {
     "id": "claude:multi-agent-governance",
@@ -414,14 +422,6 @@
     "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models",
     "source": "gemma",
     "description": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly."
-  },
-  {
-    "id": "claude:announcements",
-    "title": "Announcements",
-    "date": "2026-11-09",
-    "url": "https://www.anthropic.com/news/announcements",
-    "source": "claude",
-    "description": "Announcements"
   },
   {
     "id": "claude:claude-electronics-design",
