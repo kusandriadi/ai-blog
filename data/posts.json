@@ -8,6 +8,14 @@
     "description": ""
   },
   {
+    "id": "claude:progress-on-flashprove",
+    "title": "Progress on FlashProve: New features and improved efficiency",
+    "date": "2026-12-17",
+    "url": "https://www.anthropic.com/research/progress-on-flashprove",
+    "source": "claude",
+    "description": "FlashProve is our open-source research prototype for proving that an AI provider's replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs."
+  },
+  {
     "id": "claude:model-hardware-standard-arm",
     "title": "Advancing the Model Hardware Standard with Arm",
     "date": "2026-12-16",
@@ -172,6 +180,14 @@
     "title": "Nano Banana 3 brings precise creative control to your images",
     "date": "2026-12-08",
     "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+    "source": "gemma",
+    "description": ""
+  },
+  {
+    "id": "gemma:introducing-gemini-helium",
+    "title": "Introducing Gemini Helium",
+    "date": "2026-12-08",
+    "url": "https://deepmind.google/blog/introducing-gemini-helium",
     "source": "gemma",
     "description": ""
   },
