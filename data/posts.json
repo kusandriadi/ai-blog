@@ -8,6 +8,22 @@
     "description": ""
   },
   {
+    "id": "claude:safeguards",
+    "title": "Expanding our safeguards on AI research",
+    "date": "2026-12-18",
+    "url": "https://www.anthropic.com/news/safeguards",
+    "source": "claude",
+    "description": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development."
+  },
+  {
+    "id": "claude:expanding-safeguards-ai-research",
+    "title": "Expanding our safeguards on AI research",
+    "date": "2026-12-18",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "source": "claude",
+    "description": ""
+  },
+  {
     "id": "claude:progress-on-flashprove",
     "title": "Progress on FlashProve: New features and improved efficiency",
     "date": "2026-12-17",
@@ -822,14 +838,6 @@
     "url": "https://x.ai/news/grok-voice-3",
     "source": "xai",
     "description": "The world’s most intelligent voice model."
-  },
-  {
-    "id": "claude:safeguards",
-    "title": "Preparing for the 2026 US midterms",
-    "date": "2026-10-14",
-    "url": "https://www.anthropic.com/news/safeguards",
-    "source": "claude",
-    "description": "Earlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms."
   },
   {
     "id": "gemma:developing-gemini-4-argon-responsibly-and-safely",
