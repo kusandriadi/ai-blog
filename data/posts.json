@@ -48,6 +48,14 @@
     "description": "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated."
   },
   {
+    "id": "claude:piloting-a-speed-limit",
+    "title": "Piloting a speed limit on AI self-improvement",
+    "date": "2026-12-21",
+    "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "source": "claude",
+    "description": ""
+  },
+  {
     "id": "claude:safeguards",
     "title": "Expanding our safeguards on AI research",
     "date": "2026-12-18",
