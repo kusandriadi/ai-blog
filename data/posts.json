@@ -8,6 +8,14 @@
     "description": ""
   },
   {
+    "id": "claude:tools-for-a-golden-library",
+    "title": "Tools for building a golden library for all of mathematics",
+    "date": "2026-12-23",
+    "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+    "source": "claude",
+    "description": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians."
+  },
+  {
     "id": "claude:will-claude-discover-dark-matter",
     "title": "Will Claude discover dark matter? No, but it can help (a lot)",
     "date": "2026-12-22",
